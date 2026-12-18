@@ -1,0 +1,6 @@
+{
+  "etudiant": 0,
+  "senior": 1,
+  "gratuit": 2,
+  "agent": 3
+}

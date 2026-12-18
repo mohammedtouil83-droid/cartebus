@@ -1,0 +1,178 @@
+{
+ "projet": "p34",
+ "etudiant": {
+  "prenom": "Mohammed",
+  "nom": "Touil",
+  "debut": "2026-12-13T15:51:57.170Z"
+ },
+ "essais": [
+  {
+   "t": "2026-12-13T15:57:45.068Z",
+   "type": "essai",
+   "defi": "p1.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:01:55.244Z",
+   "type": "essai",
+   "defi": "p1.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:05:01.188Z",
+   "type": "essai",
+   "defi": "p1.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:06:12.960Z",
+   "type": "essai",
+   "defi": "p2.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:07:48.758Z",
+   "type": "essai",
+   "defi": "p2.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:08:17.975Z",
+   "type": "essai",
+   "defi": "p2.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:08:56.212Z",
+   "type": "essai",
+   "defi": "p3.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:09:46.130Z",
+   "type": "essai",
+   "defi": "p3.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:10:08.617Z",
+   "type": "essai",
+   "defi": "p3.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:11:05.314Z",
+   "type": "essai",
+   "defi": "p4.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:11:41.814Z",
+   "type": "essai",
+   "defi": "p4.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:12:04.623Z",
+   "type": "essai",
+   "defi": "p4.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:13:20.655Z",
+   "type": "essai",
+   "defi": "p5.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:14:03.716Z",
+   "type": "essai",
+   "defi": "p5.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:14:37.534Z",
+   "type": "essai",
+   "defi": "p5.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:15:44.933Z",
+   "type": "essai",
+   "defi": "p6.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:24:57.261Z",
+   "type": "essai",
+   "defi": "p6.c2",
+   "ok": false
+  },
+  {
+   "t": "2026-12-13T16:26:28.759Z",
+   "type": "essai",
+   "defi": "p6.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:27:01.197Z",
+   "type": "essai",
+   "defi": "p6.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:27:58.184Z",
+   "type": "essai",
+   "defi": "p7.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:29:49.901Z",
+   "type": "essai",
+   "defi": "p7.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:30:15.938Z",
+   "type": "essai",
+   "defi": "p7.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:31:21.019Z",
+   "type": "essai",
+   "defi": "p8.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:31:59.406Z",
+   "type": "essai",
+   "defi": "p8.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:32:36.194Z",
+   "type": "essai",
+   "defi": "p8.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:33:52.779Z",
+   "type": "essai",
+   "defi": "p9.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T16:34:38.410Z",
+   "type": "essai",
+   "defi": "p9.c2",
+   "ok": false
+  },
+  {
+   "t": "2026-12-13T16:35:54.372Z",
+   "type": "essai",
+   "defi": "p9.c2",
+   "ok": true
+  }
+ ]
+}
